@@ -19,6 +19,6 @@ michela-negro.jpg
 marta-missiaggia.jpg
 francesco-cordoni.jpg
 shawn-walker.jpg
-heid-klem.jpeg
+heidi-klem.jpeg
 Partner logos (PNG, transparent background):
 partner-logo-1.png … partner-logo-4.png
