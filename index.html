@@ -112,7 +112,8 @@ textarea.input { min-height: 90px; resize: vertical; }
 .photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
 .footer-links a { color: var(--color-neutral-200); text-decoration: none; }
 .footer-links a:hover { color: var(--color-accent-300); }
-@media (max-width: 760px) { .hero-meta { grid-template-columns: 1fr !important; } .reg-grid { grid-template-columns: 1fr !important; } .footer-cols { flex-direction: column; } }
+@media (max-width: 960px) { .hero-meta { grid-template-columns: 1fr !important; } }
+@media (max-width: 760px) { .reg-grid { grid-template-columns: 1fr !important; } .footer-cols { flex-direction: column; } }
 @media (max-width: 640px) { .wrap { padding-left: 20px !important; padding-right: 20px !important; } h1 { font-size: 34px !important; } }
 </style>
 </head>
@@ -145,22 +146,30 @@ textarea.input { min-height: 90px; resize: vertical; }
 <div class="page" id="home">
     <section style="position:relative;overflow:hidden;min-height:540px;display:flex;align-items:center;border-bottom:1px solid var(--color-divider);margin-bottom:56px;">
       <canvas class="hero-canvas" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;display:block;background:radial-gradient(ellipse 45% 60% at 76% 42%, var(--color-section) 0%, transparent 70%), radial-gradient(ellipse 30% 35% at 62% 80%, var(--color-section-glow) 0%, transparent 70%), var(--color-bg);"></canvas>
-      <div style="position:absolute;inset:0;background:linear-gradient(90deg, var(--color-bg) 0%, color-mix(in srgb, var(--color-bg) 78%, transparent) 38%, transparent 72%);pointer-events:none;"></div>
+      <div style="position:absolute;inset:0;background:color-mix(in srgb, var(--color-bg) 50%, transparent);pointer-events:none;"></div>
       <div class="wrap" style="position:relative;padding:88px 32px 80px;width:100%;">
-        <h1 style="font-size:52px;max-width:14ch;">AI Opportunities in Science: Partnerships, Interdisciplinary Research and Education</h1>
-        <p style="font-size:17px;max-width:52ch;color:var(--color-neutral-200);">A two-day workshop that maps AI and machine-learning activity across LSU and turns it into new collaborations.</p>
-        
-        <div class="hero-meta" style="max-width:900px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:28px 40px;margin-top:28px;align-items:center;">
-          <div><div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-accent-300);margin-bottom:4px;">Date</div><div style="font-size:24px;font-weight:500;">February 19–20, 2027</div></div>
-          <div><div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-accent-300);margin-bottom:4px;">Location</div><div style="font-size:24px;font-weight:500;">Our Lady of the Lake Interdisciplinary Science Building, LSU</div></div>
-          <div><div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-accent-300);margin-bottom:4px;">Present a Poster</div><div style="font-size:24px;font-weight:500;">Register to present a poster and stand a chance to win one of our prestigious Best Poster Awards</div></div>
-          <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfdPZAT3FxunpHV9kbI8IgfMOl3u6HBDMF5BWtPjGLbIG8tdw/viewform" target="_blank" rel="noopener" class="site-cta">Register now</a>
-            <a href="#program" class="btn btn-secondary" style="border-radius:999px;padding:10px 20px;font-size:15px;">View program</a>
+        <h1 style="font-size:52px;max-width:24ch;margin-left:auto;margin-right:auto;text-align:center;text-wrap:balance;">AI Opportunities in Science: Partnerships, Interdisciplinary Research and Education</h1>
+        <p style="font-size:17px;max-width:52ch;margin:16px auto 0;text-align:center;text-wrap:balance;color:var(--color-neutral-200);">A two-day workshop that maps AI and machine-learning activity across LSU and turns it into new collaborations.</p>
+        <div class="hero-meta" style="display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1fr) minmax(0,1.15fr);gap:36px 40px;margin-top:56px;align-items:stretch;">
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <div><div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-accent-300);margin-bottom:4px;">Date</div><div style="font-size:24px;line-height:1.35;font-weight:500;">February 19–20, 2027</div></div>
+            <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfdPZAT3FxunpHV9kbI8IgfMOl3u6HBDMF5BWtPjGLbIG8tdw/viewform" target="_blank" rel="noopener" class="site-cta">Register now</a>
+              <a href="#program" class="btn btn-secondary" style="border-radius:999px;padding:10px 20px;font-size:15px;">View program</a>
+            </div>
           </div>
-          <div><a href="https://map.concept3d.com/?id=743#!ce/28337?m/1213560?s/" target="_blank" rel="noopener" class="btn btn-secondary" style="border-radius:999px;padding:10px 20px;font-size:15px;">Getting here ↗</a></div>
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <div><div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-accent-300);margin-bottom:4px;">Location</div><div style="font-size:24px;line-height:1.35;font-weight:500;">Our Lady of the Lake Interdisciplinary Science Building, LSU</div></div>
+            <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <a href="https://map.concept3d.com/?id=743#!ce/28337?m/1213560?s/" target="_blank" rel="noopener" class="btn btn-secondary" style="border-radius:999px;padding:10px 20px;font-size:15px;">Getting here ↗</a>
+            </div>
           </div>
-          <div><a href="https://docs.google.com/forms/d/e/1FAIpQLSfdPZAT3FxunpHV9kbI8IgfMOl3u6HBDMF5BWtPjGLbIG8tdw/viewform" target="_blank" rel="noopener" class="btn btn-secondary" style="border-radius:999px;padding:10px 20px;font-size:15px;">Poster Registration</a></div>
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <div><div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-accent-300);margin-bottom:4px;">Present a Poster</div><div style="font-size:24px;line-height:1.35;font-weight:500;">Register to present a poster and stand a chance to win one of our prestigious Best Poster Awards</div></div>
+            <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfdPZAT3FxunpHV9kbI8IgfMOl3u6HBDMF5BWtPjGLbIG8tdw/viewform" target="_blank" rel="noopener" class="btn btn-secondary" style="border-radius:999px;padding:10px 20px;font-size:15px;">Poster Registration</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -290,20 +299,19 @@ textarea.input { min-height: 90px; resize: vertical; }
           <p class="card-body" style="font-style:italic;">Four years post ChatGPT: What’s here, what’s gone, and what will always be?</p>
           <div style="margin-top:auto;padding-top:14px;"><span class="tag tag-outline">Computer Science</span></div>
         </div>
-         <div class="speaker-card" style="padding:24px;display:flex;flex-direction:column;">
-          <div style="width:96px;height:96px;margin-bottom:16px;position:relative;overflow:hidden;flex-shrink:0;background:var(--color-accent-800);border:1px solid var(--color-divider);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:500;color:var(--color-accent-200);letter-spacing:0.04em;">RK<img class="photo" src="photos/revati-kumar.jpg" alt="Dr.Revati Kumaar" onerror="this.remove()"></div>
-          <h4 style="margin-bottom:2px;">Dr. Revati Kumar</h4>
+        <div class="speaker-card" style="padding:24px;display:flex;flex-direction:column;">
+          <div style="width:96px;height:96px;margin-bottom:16px;position:relative;overflow:hidden;flex-shrink:0;background:var(--color-accent-800);border:1px solid var(--color-divider);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:500;color:var(--color-accent-200);letter-spacing:0.04em;">RK<img class="photo" src="photos/revati-kumar.jpg" alt="Dr. Revati Kumar" onerror="this.remove()"></div>
+          <h4 style="margin-bottom:2px;">Dr. Revati Kumar</h4>
           <p class="card-meta" style="margin-bottom:12px;">Dept. of Chemistry</p>
           <p class="card-body" style="font-style:italic;">TBD</p>
           <div style="margin-top:auto;padding-top:14px;"><span class="tag tag-outline">Chemistry</span></div>
         </div>
-         <div class="speaker-card" style="padding:24px;display:flex;flex-direction:column;">
+        <div class="speaker-card" style="padding:24px;display:flex;flex-direction:column;">
           <div style="width:96px;height:96px;margin-bottom:16px;position:relative;overflow:hidden;flex-shrink:0;background:var(--color-accent-800);border:1px solid var(--color-divider);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:500;color:var(--color-accent-200);letter-spacing:0.04em;">HK<img class="photo" src="photos/heidi-klem.jpg" alt="Dr. Heidi Klem" onerror="this.remove()"></div>
           <h4 style="margin-bottom:2px;">Dr. Heidi Klem</h4>
           <p class="card-meta" style="margin-bottom:12px;">Dept. of Biological Sciences</p>
           <p class="card-body" style="font-style:italic;">From Toolkit to Training Set: QMzyme and Enzyme Simulations in the Age of AI</p>
           <div style="margin-top:auto;padding-top:14px;"><span class="tag tag-outline">Biochemistry</span></div>
-           
         </div>
       </div>
     </section>
@@ -530,16 +538,22 @@ textarea.input { min-height: 90px; resize: vertical; }
       <div class="wrap" style="position:relative;padding:64px 32px;width:100%;">
         <h6 style="color:var(--color-accent);">Policy</h6>
         <h1>Code of Conduct</h1>
-        <p style="max-width:60ch;color:var(--color-neutral-300);">This workshop follows the American Physical Society’s Code of Conduct for meetings, derived from the APS <a href="https://www.aps.org/about/governance/policies-procedures/ethics" target="_blank" rel="noopener">Ethics Guidelines</a>.</p>
+        <p style="max-width:60ch;color:var(--color-neutral-300);">This workshop follows the AI Club Code of Conduct, which draws on the American Physical Society’s Code of Conduct for meetings and the APS <a href="https://www.aps.org/about/governance/policies-procedures/ethics" target="_blank" rel="noopener">Ethics Guidelines</a>.</p>
       </div>
     </section>
     <section class="wrap" style="padding:0 32px 88px;">
       <div class="coc-panel" style="padding:40px;max-width:820px;display:flex;flex-direction:column;gap:16px;color:var(--color-neutral-200);">
-        <p>APS wishes to create a respectful atmosphere at our meetings for all attendees. APS's code of conduct for meetings is derived from our Ethics Guidelines.</p>
-        <p>The American Physical Society (APS)'s policy is that all participants, including attendees, vendors, APS staff, volunteers, and everyone else at APS meetings, will conduct themselves in a respectful manner that is welcoming to all participants and free from any form of discrimination, harassment, or retaliation.</p>
-        <p>Participants will treat each other with respect and consideration to create a collegial, inclusive, and professional environment at APS meetings. Creating a supportive environment to enable scientific discourse at APS meetings is the responsibility of all participants.</p>
-        <p>Participants will avoid any inappropriate actions or statements based on individual characteristics such as age, race, ethnicity, sexual orientation, gender identity, gender expression, marital status, nationality, political affiliation, ability status, educational background, or any other characteristic protected by law. Disruptive or harassing behavior of any kind will not be tolerated. Harassment includes but is not limited to inappropriate or intimidating behavior and language, unwelcome jokes or comments, unwanted touching or attention, offensive images, photography without permission, and stalking.</p>
-        <p>Violations of this code of conduct policy should be reported to meeting organizers. Sanctions may range from verbal warning, to ejection from the meeting, or to notifying appropriate authorities. Retaliation for complaints of inappropriate conduct will not be tolerated. If a participant observes inappropriate comments or actions and personal intervention seems appropriate and safe, they should be considerate of all parties before intervening.</p>
+        <p>The AI Club is committed to a respectful, welcoming, and inclusive environment at all of its meetings and events. All participants, including members, guests, speakers, organizers, and volunteers, are expected to treat one another with respect and to help keep our community free from discrimination, harassment, and retaliation.</p>
+        <h2 style="font-size:22px;margin:12px 0 0;color:var(--color-text);">Expected behavior</h2>
+        <ul style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+          <li>Treat everyone with respect and consideration, regardless of age, race, ethnicity, sexual orientation, gender identity or expression, marital status, nationality, political affiliation, ability status, educational background, or any other legally protected characteristic.</li>
+          <li>Welcome members of all experience levels in AI, and keep discussion constructive and respectful.</li>
+        </ul>
+        <h2 style="font-size:22px;margin:12px 0 0;color:var(--color-text);">Unacceptable behavior</h2>
+        <p>Disruptive or harassing behavior of any kind will not be tolerated. Harassment includes, but is not limited to, intimidating behavior or language, unwelcome jokes or comments, unwanted touching or attention, offensive images, photographing or recording others without permission, and stalking.</p>
+        <h2 style="font-size:22px;margin:12px 0 0;color:var(--color-text);">Reporting and consequences</h2>
+        <p>Please report violations to the workshop co-chairs or any member of the organizing committee. Responses range from a verbal warning to removal from the event and, where appropriate, notifying university authorities. Retaliation against anyone who reports inappropriate conduct in good faith will not be tolerated.</p>
+        <p>If you witness inappropriate behavior and it seems safe to step in, please be considerate of everyone involved, or report it to the workshop co-chairs or any member of the organizing committee.</p>
         <a href="mailto:pdang5@lsu.edu,jkapit1@lsu.edu?subject=%5BASPIRE%202027%5D%20Code%20of%20conduct%20concern" class="btn btn-secondary" style="margin-top:8px;width:fit-content;">Report a concern</a>
       </div>
     </section>
